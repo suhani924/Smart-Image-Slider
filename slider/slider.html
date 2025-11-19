@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Image Slider</title>
+    <link rel="stylesheet" href="slider.css">
+</head>
+
+<body>
+
+<div class="mainBox">
+    <h2>Smart Image Slider</h2>
+
+    <img id="mainImg" src="" alt="">
+    <p id="capBox"></p>
+    <p id="countBox"></p>
+    <p id="msg"></p>
+
+    <button onclick="prev()">Prev</button>
+    <button onclick="next()">Next</button>
+
+    <br><br>
+    <input type="text" id="newURL" placeholder="Image URL">
+    <br><br>
+    <input type="text" id="newCap" placeholder="Caption">
+    <br><br>
+    <button onclick="add()">Add Slide</button>
+
+    <br><br>
+    <button onclick="autoStart()">Start Auto</button>
+    <button onclick="autoStop()">Stop Auto</button>
+
+</div>
+
+<script src="slider.js"></script>
+
+</body>
+</html>
